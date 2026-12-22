@@ -1,5 +1,7 @@
 {
   "name": "StichkinsLive",
+  "emitLegacyScripts": false,
+  
   "servePort": 8000,
   "tree": {
     "$className": "DataModel",

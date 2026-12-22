@@ -7,7 +7,7 @@
 ```
 <!-- Project Stack -->
 ![Roblox](https://img.shields.io/badge/Platform-Roblox-e30000?logo=roblox&logoColor=white)
-![Rojo](https://img.shields.io/badge/Sync-Rojo-00b300?logo=roblox&logoColor=white)
+![Rojo](https://img.shields.io/badge/Sync-Rojo-fg00b300?logo=roblox&logoColor=white)
 ![Wally](https://img.shields.io/badge/Packages-Wally-5c6bc0?logoColor=white)
 ![Rokit](https://img.shields.io/badge/Toolchain-Rokit-f57c00?logoColor=white)
 
