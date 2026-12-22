@@ -1,10 +1,10 @@
 # Stitchkins — Developer README
-
+```
  ▄▄▄▄ ▄▄▄▄▄ ▄▄ ▄▄▄▄▄  ▄▄▄▄ ▄▄ ▄▄ ▄▄ ▄▄ ▄▄ ▄▄  ▄▄      ▄ ▄▄▄▄▄ ▄▄▄▄   ▄▄▄   ▄▄  ▄▄▄▄  ▄▄▄▄ ▄▄▄▄▄
 ▒█▀▀▀ ▀██▀▀ ▄▄ ▀██▀▀ ██▀██ ██▄▄█ ██▄▀▀ ▄▄ ███▄██      ▀██▀▀██ ██▀██ ▄█▀██  ██ ▄█▀▀▀ ██▀██ ▀██▀▀
 ▀▀▓▓▄  ▒▒   ▓▓  ▒▒   ██ ▀▀ █▀▀██ ██▀█▄ ▓▓ ▓▓ ▀▓▓       ██▀▀▀  ▓▓▀█▄ ▓▓ ▓▓ ▄▄█ ▓▓▀▀  ██ ▀▀  ▒▒  
 ▀▀▀▀▀  ▀▀   ▀▀  ▀▀   ▀▀▀▀▀ ▀▀ ▀▀ ▀▀ ▀▀ ▀▀ ▀▀  ▀▀       ▀▀     ▀▀ ▀▀  ▀▀▀  ▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀  ▀▀  
-
+```
 <!-- Project Stack -->
 ![Roblox](https://img.shields.io/badge/Platform-Roblox-e30000?logo=roblox&logoColor=white)
 ![Rojo](https://img.shields.io/badge/Sync-Rojo-00b300?logo=roblox&logoColor=white)
@@ -112,7 +112,7 @@ rojo serve default.project.json
 ---
 
 *For toolchain version changes, update `rokit.toml` and notify the team before merging.*
-
+```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣾⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⢀⣀⣤⣾⠋⠀⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⢹⣟⠉⠉⠁⠀⠀⠛⠳⣦⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
