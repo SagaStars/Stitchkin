@@ -1,0 +1,27 @@
+{
+  "name": "StichkinsLive",
+  "servePort": 8000,
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "Packages": {
+        "$path": "Packages"
+      },
+      "_Common": {
+        "$path": "src/Common"
+      },
+      "_Client": {
+        "$path": "src/Client"
+      }
+    },
+
+    "ServerScriptService": {
+      "$ignoreUnknownInstances": true,
+      "_Server": {
+        "$path": "src/Server"
+      }
+    }
+  }
+}
