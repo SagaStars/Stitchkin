@@ -13,7 +13,7 @@
 
 ---     
 
-> **Maintained by:** @SagaStars 🌠 Head of Programmer  
+> **Maintained by:** @SagaStars 🌠 Lead Programmer  
 > **Architecture:** One-place only, main-code only
 
 > **Toolchain:** Rokit · Rojo · Wally · Git
