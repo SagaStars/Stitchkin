@@ -148,7 +148,7 @@ function DataManager.tryCreateSession(player: Player): PlayerSession?
 
 	if player.Parent == game.Players then
 		local replica = ReplicaServer.New({
-			Token = REPLICA_TOKEN :: any, -- Type checking doesn't recognize this as 'ReplicaToken' for some reason
+			Token = REPLICA_TOKEN,
 			Tags = { UserId = player.UserId },
 			Data = profile.Data,
 			UnreplicatedKeys = {},

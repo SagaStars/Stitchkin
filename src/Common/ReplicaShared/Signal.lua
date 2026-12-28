@@ -105,7 +105,6 @@ function Signal.New<T...>(): Signal<T...>
 	setmetatable(self, Signal)
 
 	return self
-
 end
 
 function Signal:Connect(listener: (...any) -> ())

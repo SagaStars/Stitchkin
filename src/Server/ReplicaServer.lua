@@ -691,8 +691,10 @@ function Replica:BindToInstance(instance: Instance)
 		error(`[{script.Name}]: Can't change Replica bind to another Instance`)
 	end
 	
-	if instance:IsA("Model") == true and (instance.ModelStreamingMode == Enum.ModelStreamingMode.Default or instance.ModelStreamingMode == Enum.ModelStreamingMode.Nonatomic) then
-		warn(`[{script.Name}]: Bound Replica to a model that has improper "ModelStreamingMode" setup; Traceback:\n` .. debug.traceback())
+	if instance:IsA("Model") then
+		if (instance.ModelStreamingMode == Enum.ModelStreamingMode.Default or instance.ModelStreamingMode == Enum.ModelStreamingMode.Nonatomic) then
+			warn(`[{script.Name}]: Bound Replica to a model that has improper "ModelStreamingMode" setup; Traceback:\n` .. debug.traceback())
+		end
 	end
 	
 	local bind_value = BindValuePrefab:Clone()

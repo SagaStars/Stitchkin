@@ -26,7 +26,7 @@ local function readonly<T>(base: T): T
 	return self
 end
 
-local function applyPartial<T, P>(fullState: T, partial: P, REMOVE_KEY: any?, __isRecursive: boolean?): T
+local function applyPartial<T, P>(fullState: {}, partial: any, REMOVE_KEY: any?, __isRecursive: boolean?): {}
 	if DEBUG_ENABLED then
 		if not __isRecursive then
 			warn(`[DEBUG.TableUtil] Full state of original table being partially mutated:`, fullState)
