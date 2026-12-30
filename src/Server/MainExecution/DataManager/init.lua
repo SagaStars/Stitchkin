@@ -21,7 +21,7 @@ local PlayerAttributeManager = require(script.PlayerAttributeManager)
 local ProfileStore = require(script.ProfileStore)
 local ReplicaServer = require(game.ServerScriptService._Server.ReplicaServer)
 
-local PetCommon = require(game.ReplicatedStorage.Common.PetCommon)
+local PetCommon = require(game.ReplicatedStorage:WaitForChild("Common"):WaitForChild("PetCommon"))
 
 local CommonUtils = require(ReplicatedStorage._Shared.CommonUtils)
 local QuestTypes = require(ReplicatedStorage._Shared.Types.QuestTypes)
@@ -77,7 +77,7 @@ local cacheTemplate: DataTypes.CacheData = {
 	}
 }
 
-local store
+local store : any
 do
 	store = ProfileStore.New("_stitchkins_v1.1", profileDataTemplate :: any)
 
@@ -274,11 +274,12 @@ local function numericSlice<T>(
 	local post = options.post or noop
 	
 	local function get(player: Player)
-		return  getPlayerSession(player).Profile.Data[field]
+		local data : ProfileData = getPlayerSession(player).Profile.Data
+		return data[field]
 	end
 
 	local function set(player: Player, transform: Transformer<number>)
-		local data = getPlayerSession(player).Profile.Data
+		local data : ProfileData = getPlayerSession(player).Profile.Data
 		local value = post(transform(data[field]))
 		data[field] = value
 

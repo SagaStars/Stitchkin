@@ -12,7 +12,7 @@ local StitchkinHook = {}
 
 ---- Imports ----
 local DataManager = require(game.ServerScriptService._Server.MainExecution.DataManager)
---local PetManager = require(game.ServerScriptService._Server.MainExecution.PetManager)
+local PetManager = require(game.ServerScriptService._Server.MainExecution.PetManager)
 
 local ReplicaServer = require(game.ServerScriptService._Server.ReplicaServer)
 local DataTypes = require(game.ReplicatedStorage._Shared.Types.DataTypes)
@@ -84,24 +84,24 @@ function StitchkinHook.onSessionStarted(player: Player, session: DataManager.Pla
 	end)
 	
 	-- # Initialize existing pets
-	-- for uuid: string, stitchkin: DataTypes.Stitchkin in session.GetValue({"stitchkin"}) do
-	-- 	local pet = PetManager.new(player, stitchkin)
+	for uuid: string, stitchkin: DataTypes.Stitchkin in session.GetValue({"stitchkin"}) do
+		local pet = PetManager.new(player, stitchkin)
 		
-	-- 	if stitchkin.equipped then
-	-- 		pet:Spawn()
-	-- 	end
-	-- end
+		if stitchkin.equipped then
+			pet:Spawn()
+		end
+	end
 end
 
 function StitchkinHook.onSessionEnded(player: Player, session: DataManager.PlayerSession)
-	-- for uuid: string, stitchkin: DataTypes.Stitchkin in session.GetValue({"stitchkin"}) do
-	-- 	local pet = PetManager:GetPetFromId(player, uuid)
-	-- 	if not pet then
-	-- 		continue
-	-- 	end
+	for uuid: string, stitchkin: DataTypes.Stitchkin in session.GetValue({"stitchkin"}) do
+		local pet = PetManager:GetPetFromId(player, uuid)
+		if not pet then
+			continue
+		end
 		
-	-- 	pet:Destroy()
-	-- end
+		pet:Destroy()
+	end
 end
 
 return StitchkinHook

@@ -207,9 +207,13 @@ end
 
 ----- Public -----
 
+export type Path = {string}
+
 export type Replica = {
 	Tags: {[any]: any},
 	Data: {[any]: any},
+	Path: Path,
+	
 	Id: number,
 	Token: string,
 	Parent: Replica?,
