@@ -16,12 +16,11 @@ local PetHelper = {}
 local SerializationService = game:GetService("SerializationService")
 
 ---- Imports ----
-local CosmeticsCommon = require(game.ReplicatedStorage:WaitForChild("Common").CosmeticsCommon)
-local PetCommon = require(game.ReplicatedStorage:WaitForChild("Common").PetCommon)
+local Common = game.ReplicatedStorage:WaitForChild("Common")
+local CosmeticsCommon = require(Common:WaitForChild("CosmeticsCommon"))
+local PetCommon = require(Common:WaitForChild("PetCommon"))
 local RigTranslator = require(game.ReplicatedStorage._Shared.RigTranslator)
-
 local DataTypes = require(game.ReplicatedStorage._Shared.Types.DataTypes)
-
 ---- Types ----
 
 -- All stitchkin models should share this exact structure
@@ -103,7 +102,8 @@ end
 
 -- Returns an attachment pair for the provided 'accessory' model. This pair should be used for alignment
 local function getAttachmentPair(accessory: Model, attachmentDict: {[string]: {[string]: Attachment}}): (Attachment?, Attachment?)
-	local accessoryAttachment: Attachment? = accessory.Handle:FindFirstChildOfClass("Attachment")
+	local accessoryHandle: Instance? = accessory:FindFirstChild("Hand")
+	local accessoryAttachment: Attachment? = accessoryHandle and accessoryHandle:FindFirstChildOfClass("Attachment")
 	assert(
 		accessoryAttachment,
 		`[getAttachmentPair] Failed to find an accessory attachment for "{accessory:GetFullName()}".`
@@ -136,6 +136,8 @@ end
 -- Applies the given appearance to our target BasePart
 local function applySurfaceAppearance(target: BasePart, appearance: SurfaceAppearance)
 	local old: SurfaceAppearance? = target:FindFirstChildOfClass("SurfaceAppearance")
+	if old == nil then return end
+
 	if old.Name == appearance.Name then
 		return -- No need to replace an existing pattern!
 	end
