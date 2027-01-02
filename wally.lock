@@ -8,6 +8,11 @@ version = "0.0.11"
 dependencies = []
 
 [[package]]
+name = "data-oriented-house/lemonsignal"
+version = "2.0.0"
+dependencies = []
+
+[[package]]
 name = "elttob/fusion"
 version = "0.3.0"
 dependencies = []
@@ -55,7 +60,7 @@ dependencies = []
 [[package]]
 name = "sheno/animalsurvivalfinal"
 version = "0.1.0"
-dependencies = [["Component", "sleitnick/component@2.4.10"], ["DataService", "leifstout/dataservice@1.0.0"], ["Fusion", "elttob/fusion@0.3.0"], ["Janitor", "howmanysmall/janitor@1.18.3"], ["Loader", "sleitnick/loader@2.0.0"], ["Networker", "leifstout/networker@0.3.1"], ["QuickZone", "ldgerrits/quickzone@1.5.1"], ["Shake", "sleitnick/shake@1.1.0"], ["Sift", "csqrl/sift@0.0.11"], ["Signal", "sleitnick/signal@2.0.3"], ["TaskQueue", "sleitnick/task-queue@1.0.0"], ["Timer", "sleitnick/timer@2.0.0"], ["Trove", "sleitnick/trove@1.8.0"], ["WaitFor", "sleitnick/wait-for@1.0.0"], ["ZonePlus", "mattschrubb/zoneplus@3.2.0"], ["promise", "evaera/promise@4.0.0"]]
+dependencies = [["Component", "sleitnick/component@2.4.10"], ["DataService", "leifstout/dataservice@1.0.0"], ["Fusion", "elttob/fusion@0.3.0"], ["Janitor", "howmanysmall/janitor@1.18.3"], ["Loader", "sleitnick/loader@2.0.0"], ["Networker", "leifstout/networker@0.3.1"], ["QuickZone", "ldgerrits/quickzone@1.5.1"], ["Shake", "sleitnick/shake@1.1.0"], ["Sift", "csqrl/sift@0.0.11"], ["Signal", "sleitnick/signal@2.0.3"], ["TaskQueue", "sleitnick/task-queue@1.0.0"], ["Timer", "sleitnick/timer@2.0.0"], ["Trove", "sleitnick/trove@1.8.0"], ["WaitFor", "sleitnick/wait-for@1.0.0"], ["ZonePlus", "mattschrubb/zoneplus@3.2.0"], ["lemonsignal", "data-oriented-house/lemonsignal@2.0.0"], ["promise", "evaera/promise@4.0.0"]]
 
 [[package]]
 name = "sleitnick/component"

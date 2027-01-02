@@ -19,7 +19,7 @@ local DataManager = require(game.ServerScriptService._Server.MainExecution.DataM
 
 local PetHelper = require(game.ReplicatedStorage._Shared.PetHelper)
 local PetCommon = require(game.ReplicatedStorage:WaitForChild("Common"):WaitForChild("PetCommon"))
-local Janitor = require(game.ReplicatedStorage.Packages.Janitor)
+local Janitor = require(game.ReplicatedStorage.Packages.Janitor).new()
 
 local DataTypes = require(game.ReplicatedStorage._Shared.Types.DataTypes)
 

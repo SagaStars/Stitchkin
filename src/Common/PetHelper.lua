@@ -102,7 +102,7 @@ end
 
 -- Returns an attachment pair for the provided 'accessory' model. This pair should be used for alignment
 local function getAttachmentPair(accessory: Model, attachmentDict: {[string]: {[string]: Attachment}}): (Attachment?, Attachment?)
-	local accessoryHandle: Instance? = accessory:FindFirstChild("Hand")
+	local accessoryHandle: Instance? = accessory:FindFirstChild("Handle")
 	local accessoryAttachment: Attachment? = accessoryHandle and accessoryHandle:FindFirstChildOfClass("Attachment")
 	assert(
 		accessoryAttachment,
